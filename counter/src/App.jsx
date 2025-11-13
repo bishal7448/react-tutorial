@@ -2,6 +2,14 @@ import { useState } from 'react'
 import './App.css'
 
 function App() {
+  let count = 0
+  console.log(`Count value: ${count}`)
+
+  const changeValue = () => {
+    count++
+    console.log(`Count value: ${count}`)
+  }
+
   const [counter, setCounter] = useState(0)
 
   const increment = () => {
@@ -30,6 +38,9 @@ function App() {
 
   return (
     <>
+      <h1>Value without useState: {count}</h1>
+      <button onClick={changeValue}>Change count value whithout useState</button>
+      <hr />
       <h1>Counter Problem</h1>
       <h2>Counter Value: {counter}</h2>
       <button onClick={increment}>Increment : {counter}</button>
