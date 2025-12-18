@@ -4,6 +4,7 @@ import useTheme from '../contexts/Theme'
 
 export default function ThemeBtn() {
     const {themeMode, darkTheam, lightTheam } = useTheme()
+    
     const onChangeBtn = (e) => {
         const darkModeStatus = e.currentTarget.checked
         if (darkModeStatus) {

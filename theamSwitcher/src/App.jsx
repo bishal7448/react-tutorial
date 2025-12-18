@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import './App.css'
 import { ThemeContextProvider } from './contexts/Theme'
 import ThemeBtn from './components/ThemeButton'
@@ -14,6 +14,11 @@ function App() {
   const lightTheam = () => {
     setThemeMode('light')
   }
+
+  useEffect(() => {
+    document.querySelector('html').classList.remove("light", "dark")
+    document.querySelector('html').classList.add(themeMode)
+  }, [themeMode])
 
   return (
     <ThemeContextProvider value={{themeMode, darkTheam, lightTheam}}>
