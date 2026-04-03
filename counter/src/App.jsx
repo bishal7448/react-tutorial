@@ -3,11 +3,11 @@ import './App.css'
 
 function App() {
   let count = 0
-  console.log(`Count value: ${count}`)
 
   const changeValue = () => {
     count++
     console.log(`Count value: ${count}`)
+    console.log(typeof(useState)) // useState is a function that is used to create a state variable and a function to update that variable. It is a hook that is used in functional components to manage state.
   }
 
   const [counter, setCounter] = useState(0)
@@ -32,6 +32,8 @@ function App() {
 
   const decrement = () => {
     setCounter(counter - 1)
+
+    console.log(`Counter value: ${counter}`)
   }
 
   console.log('Render')
