@@ -1,9 +1,9 @@
-import { useState, useCallback, useEffect, useRef } from 'react'
+import React, { useState, useCallback, useEffect, useRef } from 'react'
 import './App.css'
 
 function App() {
   const [length, setLength] = useState(8)
-  const [isNumberAllowed, setIsNumberAllowed] = useState(false)
+  const [isNumberAllowed, setIsNumberAllowed] = useState(true)
   const [isCharacterAllowed, setIsCharacterAllowed] = useState(false)
   const [password, setPassword] = useState('')
 
@@ -18,12 +18,12 @@ function App() {
     ]
   )
 
-  const passwordGenerator = useCallback(
+  const passwordGenerator = useCallback( // callback use for momoization of the function and avoid unnecessary re-rendering
     () => {
       let pass = ''
       let str = 'ABCDEFGHIJKLMNOPQRSTUVXYZabcdefghijklmnopqrstuvxyz'
-      let num = '0123456789'
-      let char = '!@#$%^&*`~?'
+      const num = '0123456789'
+      const char = '!@#$%^&*`~?'
 
       if(isNumberAllowed) str += num
       if(isCharacterAllowed) str += char
@@ -41,6 +41,30 @@ function App() {
       setPassword
     ]
   )
+
+  // React.useMemo(
+  //   () => {
+  //     let pass = ''
+  //     let str = 'ABCDEFGHIJKLMNOPQRSTUVXYZabcdefghijklmnopqrstuvxyz'
+  //     const num = '0123456789'
+  //     const char = '!@#$%^&*`~?'
+
+  //     if(isNumberAllowed) str += num
+  //     if(isCharacterAllowed) str += char
+
+  //     for(let i = 1; i <= length; i++) {
+  //       let charPosition = Math.floor(Math.random() * str.length + 1)
+  //       pass += str.charAt(charPosition)
+  //     }
+
+  //     setPassword(pass)
+  //   },[
+  //     length,
+  //     isNumberAllowed,
+  //     isCharacterAllowed,
+  //     setPassword
+  //   ]
+  // )
 
   useEffect(
     () => {
