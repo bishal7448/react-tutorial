@@ -4,7 +4,7 @@ import './index.css'
 import App from './App.jsx'
 import { createBrowserRouter, createRoutesFromElements, RouterProvider, Route } from 'react-router-dom'
 import Router from './Router.jsx'
-import { Home, About, Contact, User, Github, githubInfoLoader } from './components/index.js'
+import { Home, About, Contact, Login, User, Github, githubInfoLoader } from './components/index.js'
 
 // const router = createBrowserRouter([
 //   {
@@ -33,8 +33,9 @@ const router = createBrowserRouter(
       <Route path='' element={<Home />} />
       <Route path='about' element={<About />} />
       <Route path='contact' element={<Contact />} />
+      <Route path='login' element={<Login />} />
       <Route path='user/:userId' element={<User />} />
-      <Route loader={githubInfoLoader} path='github' element={<Github />} />
+      <Route path='github' loader={githubInfoLoader} element={<Github />} />
     </Route>
   )
 )

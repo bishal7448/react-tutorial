@@ -22,7 +22,7 @@ function Github() {
             <h1 className="overflow-hidden text-3xl text-black text-center p-4 m-10 rounded-3xl bg-orange-600">Github Page</h1>
             <div className='overflow-hidden text-3xl text-black text-center p-4 m-10 rounded-3xl bg-orange-600' >Follower: {data.followers}
                 <img src={data.avatar_url} alt="Avatar" className="w-20 h-20 rounded-full mx-auto mt-4" />
-                <div>{data.login}</div>
+                <div>{data['login']}</div>
             </div>
         </>
     )
