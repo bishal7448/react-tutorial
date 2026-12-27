@@ -1,108 +1,51 @@
-# React Tutorial Workspace
+# React Tutorial
 
-This repository is a collection of small React projects built while learning core and intermediate React concepts.
+Thirteen small React apps, each built to learn one idea, from a first component to routing and global state.
 
-## Live Host
+**Live gallery:** [bishal7448.github.io/react-tutorial/](https://bishal7448.github.io/react-tutorial/)
 
-- basicreact: PASTE_LINK_HERE
-- vitereact: PASTE_LINK_HERE
-- counter: PASTE_LINK_HERE
-- bgChanger: PASTE_LINK_HERE
-- passwordGenerator: PASTE_LINK_HERE
-- currencyConvertor: PASTE_LINK_HERE
-- miniContext: PASTE_LINK_HERE
-- theamSwitcher: PASTE_LINK_HERE
-- reactRouter: PASTE_LINK_HERE
-- redux: PASTE_LINK_HERE
-- todolist: PASTE_LINK_HERE
-- customReact: PASTE_LINK_HERE
+## The apps
 
-## Projects Included
+| App | What it teaches | Live |
+| :--- | :--- | :---: |
+| [**Counter**](counter) | useState and why updates are batched | [Open](https://bishal7448.github.io/react-tutorial/counter/) |
+| [**Background changer**](bgChanger) | Event handlers and inline styles | [Open](https://bishal7448.github.io/react-tutorial/bgChanger/) |
+| [**Password generator**](passwordGenerator) | useCallback, useEffect and useRef | [Open](https://bishal7448.github.io/react-tutorial/passwordGenerator/) |
+| [**Currency converter**](currencyConvertor) | A custom hook that fetches live rates | [Open](https://bishal7448.github.io/react-tutorial/currencyConvertor/) |
+| [**To-do list**](todolist) | Context API with local storage | [Open](https://bishal7448.github.io/react-tutorial/todolist/) |
+| [**Redux to-do**](redux) | Redux Toolkit slices and a store | [Open](https://bishal7448.github.io/react-tutorial/redux/) |
+| [**React Router**](reactRouter) | Nested routes, params and loaders | [Open](https://bishal7448.github.io/react-tutorial/reactRouter/) |
+| [**Theme switcher**](theamSwitcher) | Light and dark mode through context | [Open](https://bishal7448.github.io/react-tutorial/theamSwitcher/) |
+| [**Mini context**](miniContext) | Sharing a user with the Context API | [Open](https://bishal7448.github.io/react-tutorial/miniContext/) |
+| [**Props card**](tailwindcss_props) | Passing props to a component | [Open](https://bishal7448.github.io/react-tutorial/tailwindcss_props/) |
+| [**Custom React**](customReact) | Rendering an element without React | [Open](https://bishal7448.github.io/react-tutorial/customReact/) |
+| [**Hello Vite**](vitereact) | React.createElement without JSX | [Open](https://bishal7448.github.io/react-tutorial/vitereact/) |
+| [**Hello CRA**](basicreact) | The smallest Create React App | [Open](https://bishal7448.github.io/react-tutorial/basicreact/) |
 
-| Folder | Tooling | Focus |
-|---|---|---|
-| `basicreact` | Create React App | React basics and component structure |
-| `vitereact` | Vite + React | Basic React setup with Vite |
-| `counter` | Vite + React | State management with counters |
-| `bgChanger` | Vite + React + Tailwind | Dynamic UI styling and interactions |
-| `passwordGenerator` | Vite + React + Tailwind | Controlled inputs, state, and random generation |
-| `currencyConvertor` | Vite + React + Tailwind | API usage, form handling, conversion logic |
-| `miniContext` | Vite + React | Context API basics |
-| `theamSwitcher` | Vite + React + Tailwind | Theme switching with context/state |
-| `reactRouter` | Vite + React + Tailwind | Client-side routing with React Router |
-| `redux` | Vite + React + Tailwind | Redux fundamentals and app state |
-| `todolist` | Vite + React + Tailwind | CRUD-like list management |
-| `customReact` | Plain JS + HTML | Understanding React-like rendering concepts |
+## Suggested order
 
-## Prerequisites
+1. **Components:** Hello CRA, Hello Vite, Custom React, Props card
+2. **State and effects:** Counter, Background changer, Password generator
+3. **Fetching and sharing data:** Currency converter, Mini context, Theme switcher, To-do list
+4. **Bigger apps:** React Router, Redux to-do
 
-- Node.js 18+ (recommended)
-- npm 9+ (recommended)
+## Run an app
 
-## Getting Started
-
-Clone and enter the repository:
+You need Node.js 20.19 or later.
 
 ```bash
 git clone https://github.com/bishal7448/react-tutorial.git
-cd react-tutorial
-```
-
-Install dependencies and run any project:
-
-```bash
-cd <project-folder>
+cd react-tutorial/counter
 npm install
 npm run dev
 ```
 
-For `basicreact` (Create React App), use:
+Two apps differ: `basicreact` starts with `npm start`, and `customReact` only needs its `index.html` opened in a browser.
+
+## How the live gallery is built
+
+`website/` holds the gallery page. On every push to `main`, GitHub Actions runs `build-site.sh`, which builds each app and publishes them together on GitHub Pages. To build it yourself:
 
 ```bash
-cd basicreact
-npm install
-npm start
+bash build-site.sh      # output goes to _site/
 ```
-
-## Run Commands by Project
-
-### `basicreact` (Create React App)
-
-- Start dev server: `npm start`
-- Build: `npm run build`
-- Test: `npm test`
-
-### Vite projects
-
-Applies to: `vitereact`, `counter`, `bgChanger`, `passwordGenerator`, `currencyConvertor`, `miniContext`, `theamSwitcher`, `reactRouter`, `redux`, `todolist`
-
-- Start dev server: `npm run dev`
-- Build: `npm run build`
-- Lint: `npm run lint`
-- Preview production build: `npm run preview`
-
-### `customReact`
-
-This folder does not use npm scripts. Open `customReact/index.html` in a browser (or run it with a local static server).
-
-## Suggested Learning Path
-
-1. `basicreact`
-2. `vitereact`
-3. `counter`
-4. `bgChanger`
-5. `passwordGenerator`
-6. `currencyConvertor`
-7. `miniContext`
-8. `theamSwitcher`
-9. `reactRouter`
-10. `redux`
-11. `todolist`
-12. `customReact`
-
-## Notes
-
-- Each project is self-contained with its own dependencies.
-- Install packages inside the specific project folder before running commands.
-- Tailwind setup is included in projects that contain `tailwind.config.js`.
-

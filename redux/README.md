@@ -1,16 +1,25 @@
-# React + Vite
+# Redux to-do
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A to-do list with its state in a Redux store.
 
-Currently, two official plugins are available:
+**Live:** [bishal7448.github.io/react-tutorial/redux/](https://bishal7448.github.io/react-tutorial/redux/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## What it teaches
 
-## React Compiler
+- Setting up a store with Redux Toolkit.
+- Writing reducers and actions with `createSlice`.
+- Reading with `useSelector` and changing with `useDispatch`.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run it
 
-## Expanding the ESLint configuration
+```bash
+cd redux
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Good to know
+
+The slice also has actions for completing and editing, which the page does not use yet.
+
+Part of the [React Tutorial](../README.md) workspace.

@@ -37,7 +37,8 @@ const router = createBrowserRouter(
       <Route path='user/:userId' element={<User />} />
       <Route path='github' loader={githubInfoLoader} element={<Github />} />
     </Route>
-  )
+  ),
+  { basename: import.meta.env.BASE_URL } // lets the app run from a sub-folder, such as GitHub Pages
 )
 
 createRoot(document.getElementById('root')).render(

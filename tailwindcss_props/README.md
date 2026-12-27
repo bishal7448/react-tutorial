@@ -1,16 +1,24 @@
-# React + Vite
+# Props card
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A card component that receives data through props.
 
-Currently, two official plugins are available:
+**Live:** [bishal7448.github.io/react-tutorial/tailwindcss_props/](https://bishal7448.github.io/react-tutorial/tailwindcss_props/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What it teaches
 
-## React Compiler
+- Passing a prop from parent to child.
+- Giving a prop a default value.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run it
 
-## Expanding the ESLint configuration
+```bash
+cd tailwindcss_props
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Good to know
+
+Tailwind is not installed in this project, so its class names have no effect yet.
+
+Part of the [React Tutorial](../README.md) workspace.
