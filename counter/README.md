@@ -2,7 +2,7 @@
 
 A counter that shows why state needs `useState` and how React batches updates.
 
-**Live:** [bishal7448.github.io/react-tutorial/counter/](https://bishal7448.github.io/react-tutorial/counter/)
+**Live:** [bishal7448.github.io/react-tutorial/counter](https://bishal7448.github.io/react-tutorial/counter)
 
 ## What it teaches
 

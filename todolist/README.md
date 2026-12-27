@@ -2,7 +2,7 @@
 
 A to-do list you can add to, edit, complete and delete from. It is still there after a refresh.
 
-**Live:** [bishal7448.github.io/react-tutorial/todolist/](https://bishal7448.github.io/react-tutorial/todolist/)
+**Live:** [bishal7448.github.io/react-tutorial/todolist](https://bishal7448.github.io/react-tutorial/todolist)
 
 ## What it teaches
 

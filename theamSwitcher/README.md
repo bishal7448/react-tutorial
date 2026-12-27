@@ -2,7 +2,7 @@
 
 Switches a product card between light and dark mode.
 
-**Live:** [bishal7448.github.io/react-tutorial/theamSwitcher/](https://bishal7448.github.io/react-tutorial/theamSwitcher/)
+**Live:** [bishal7448.github.io/react-tutorial/theamSwitcher](https://bishal7448.github.io/react-tutorial/theamSwitcher)
 
 ## What it teaches
 

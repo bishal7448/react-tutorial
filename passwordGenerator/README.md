@@ -2,7 +2,7 @@
 
 Generates a random password with a chosen length, numbers and symbols, and copies it.
 
-**Live:** [bishal7448.github.io/react-tutorial/passwordGenerator/](https://bishal7448.github.io/react-tutorial/passwordGenerator/)
+**Live:** [bishal7448.github.io/react-tutorial/passwordGenerator](https://bishal7448.github.io/react-tutorial/passwordGenerator)
 
 ## What it teaches
 

@@ -2,7 +2,7 @@
 
 A small login form that shares the user with another component.
 
-**Live:** [bishal7448.github.io/react-tutorial/miniContext/](https://bishal7448.github.io/react-tutorial/miniContext/)
+**Live:** [bishal7448.github.io/react-tutorial/miniContext](https://bishal7448.github.io/react-tutorial/miniContext)
 
 ## What it teaches
 

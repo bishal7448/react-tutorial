@@ -2,7 +2,7 @@
 
 A multi-page site with shared header and footer.
 
-**Live:** [bishal7448.github.io/react-tutorial/reactRouter/](https://bishal7448.github.io/react-tutorial/reactRouter/)
+**Live:** [bishal7448.github.io/react-tutorial/reactRouter](https://bishal7448.github.io/react-tutorial/reactRouter)
 
 ## What it teaches
 

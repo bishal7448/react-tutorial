@@ -2,7 +2,7 @@
 
 The first Vite project, used to call `React.createElement` directly.
 
-**Live:** [bishal7448.github.io/react-tutorial/vitereact/](https://bishal7448.github.io/react-tutorial/vitereact/)
+**Live:** [bishal7448.github.io/react-tutorial/vitereact](https://bishal7448.github.io/react-tutorial/vitereact)
 
 ## What it teaches
 

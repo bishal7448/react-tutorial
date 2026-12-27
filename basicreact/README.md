@@ -2,7 +2,7 @@
 
 The first project, made with Create React App.
 
-**Live:** [bishal7448.github.io/react-tutorial/basicreact/](https://bishal7448.github.io/react-tutorial/basicreact/)
+**Live:** [bishal7448.github.io/react-tutorial/basicreact](https://bishal7448.github.io/react-tutorial/basicreact)
 
 ## What it teaches
 

@@ -2,7 +2,7 @@
 
 Converts between currencies using live exchange rates.
 
-**Live:** [bishal7448.github.io/react-tutorial/currencyConvertor/](https://bishal7448.github.io/react-tutorial/currencyConvertor/)
+**Live:** [bishal7448.github.io/react-tutorial/currencyConvertor](https://bishal7448.github.io/react-tutorial/currencyConvertor)
 
 ## What it teaches
 

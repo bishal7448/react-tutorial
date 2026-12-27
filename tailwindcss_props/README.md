@@ -2,7 +2,7 @@
 
 A card component that receives data through props.
 
-**Live:** [bishal7448.github.io/react-tutorial/tailwindcss_props/](https://bishal7448.github.io/react-tutorial/tailwindcss_props/)
+**Live:** [bishal7448.github.io/react-tutorial/tailwindcss_props](https://bishal7448.github.io/react-tutorial/tailwindcss_props)
 
 ## What it teaches
 

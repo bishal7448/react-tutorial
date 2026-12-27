@@ -2,7 +2,7 @@
 
 A to-do list with its state in a Redux store.
 
-**Live:** [bishal7448.github.io/react-tutorial/redux/](https://bishal7448.github.io/react-tutorial/redux/)
+**Live:** [bishal7448.github.io/react-tutorial/redux](https://bishal7448.github.io/react-tutorial/redux)
 
 ## What it teaches
 

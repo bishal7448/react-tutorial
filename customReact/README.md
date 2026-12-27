@@ -2,7 +2,7 @@
 
 A tiny version of what React does: turning an object into an element on the page.
 
-**Live:** [bishal7448.github.io/react-tutorial/customReact/](https://bishal7448.github.io/react-tutorial/customReact/)
+**Live:** [bishal7448.github.io/react-tutorial/customReact](https://bishal7448.github.io/react-tutorial/customReact)
 
 ## What it teaches
 

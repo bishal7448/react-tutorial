@@ -2,7 +2,7 @@
 
 Click a colour and the whole page changes to it.
 
-**Live:** [bishal7448.github.io/react-tutorial/bgChanger/](https://bishal7448.github.io/react-tutorial/bgChanger/)
+**Live:** [bishal7448.github.io/react-tutorial/bgChanger](https://bishal7448.github.io/react-tutorial/bgChanger)
 
 ## What it teaches
 
